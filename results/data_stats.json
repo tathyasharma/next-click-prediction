@@ -1,0 +1,71 @@
+{
+  "train_clicks": 2695512,
+  "train_sessions": 653962,
+  "train_items": 16703,
+  "days": [
+    {
+      "day": 0,
+      "date": "2014-09-22",
+      "vocab_before": 16703,
+      "clicks_on_items_unseen_in_train": 0.012301466572340769,
+      "eval_sessions": 5000,
+      "eval_predictions": 14856
+    },
+    {
+      "day": 1,
+      "date": "2014-09-23",
+      "vocab_before": 16734,
+      "clicks_on_items_unseen_in_train": 0.03495447579554678,
+      "eval_sessions": 5000,
+      "eval_predictions": 17389
+    },
+    {
+      "day": 2,
+      "date": "2014-09-24",
+      "vocab_before": 16770,
+      "clicks_on_items_unseen_in_train": 0.0324370442597931,
+      "eval_sessions": 5000,
+      "eval_predictions": 14899
+    },
+    {
+      "day": 3,
+      "date": "2014-09-25",
+      "vocab_before": 16825,
+      "clicks_on_items_unseen_in_train": 0.04030024818010469,
+      "eval_sessions": 5000,
+      "eval_predictions": 14148
+    },
+    {
+      "day": 4,
+      "date": "2014-09-26",
+      "vocab_before": 16868,
+      "clicks_on_items_unseen_in_train": 0.054187627514381,
+      "eval_sessions": 5000,
+      "eval_predictions": 14922
+    },
+    {
+      "day": 5,
+      "date": "2014-09-27",
+      "vocab_before": 16921,
+      "clicks_on_items_unseen_in_train": 0.14153500905018146,
+      "eval_sessions": 5000,
+      "eval_predictions": 17484
+    },
+    {
+      "day": 6,
+      "date": "2014-09-28",
+      "vocab_before": 16979,
+      "clicks_on_items_unseen_in_train": 0.25124096621856096,
+      "eval_sessions": 5000,
+      "eval_predictions": 18828
+    },
+    {
+      "day": 7,
+      "date": "2014-09-29",
+      "vocab_before": 16985,
+      "clicks_on_items_unseen_in_train": 0.3096309287784048,
+      "eval_sessions": 5000,
+      "eval_predictions": 18561
+    }
+  ]
+}
